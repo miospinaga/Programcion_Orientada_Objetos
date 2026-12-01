@@ -31,3 +31,6 @@ Por consola: `javac -encoding UTF-8 -d out src/Hotel/*.java && java -cp out Hote
 
 ## Layouts usados
 BorderLayout, GridLayout, BoxLayout y FlowLayout (habitaciones); GridBagLayout (ingreso y salida).
+
+
+<img width="2781" height="1182" alt="logo-Universidad-Nacional" src="https://github.com/user-attachments/assets/9352a467-55fa-403f-8913-f0079ce3f30b" />
